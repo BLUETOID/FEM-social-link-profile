@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+  /* 1. Global Reset & Body Centering */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  
+  body {
+    background-color: #141414; 
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  
+  .card {
+    background-color:hsl(0, 0%, 12%); 
+    width: 380px;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+ 
+  .avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+  }
+  
+  h2 { font-size: 24px; font-weight: 600; margin-bottom: 8px; }
+  
+  .location {
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 25px;
+  }
+  
+  .bio { font-size: 14px; color: #dcdcdc; margin-bottom: 25px; }
+
+  
+  .link-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background-color:hsl(0, 0%, 20%);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+ 
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="/assets/images/avatar-jessica.jpeg" alt="Jessica" class="avatar">
+    
+    <h2>Jessica Randall</h2>
+    <p class="location">London, United Kingdom</p>
+    <p class="bio">"Front-end developer and avid reader."</p>
+
+    <a href="#" class="link-btn">GitHub</a>
+    <a href="#" class="link-btn">Frontend Mentor</a>
+    <a href="#" class="link-btn">LinkedIn</a>
+    <a href="#" class="link-btn">Twitter</a>
+    <a href="#" class="link-btn">Instagram</a>
+  </div>
+
+</body>
+</html>
